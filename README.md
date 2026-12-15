@@ -2,7 +2,7 @@
 
 Fine-tunes a small open LLM with QLoRA so it turns an English question plus a table schema into a SQL query. The project compares the base model with the fine-tuned model on held-out questions using exact match and execution accuracy.
 
-**Adapter on Hugging Face:** <HF_LINK>
+**Adapter on Hugging Face:**[kesavan7777/qwen2.5-coder-1.5b-text2sql-lora](https://huggingface.co/kesavan7777/qwen2.5-coder-1.5b-text2sql-lora)
 **Demo:** see screenshots below (Gradio app, `src/app.py`)
 
 ## Results
@@ -62,7 +62,7 @@ The same prompt template (`src/t2s_utils.py`) is used for training, evaluation a
 Run locally or in Colab:
 ```bash
 pip install -r requirements.txt
-ADAPTER=<path or HF repo id> python src/app.py
+ADAPTER=kesavan7777/qwen2.5-coder-1.5b-text2sql-lora python src/app.py
 ```
 
 ## Repo layout
